@@ -4,7 +4,7 @@
 ## Sobre mim
 - 🎓 Cursando ADS na UniCesumar 2° ano
 - 📍 Terra Roxa, Paraná
-- 💻 Foco em desenvolvimento web e Full Stack
+- 💻 Foco em desenvolvimento web e FullStack
 - 🌱 Aprendendo e desenvolvendo sistemas em Java, HTML, CSS, JS, python, Django
 - 💼 Em busca da minha primeira oportunidade na área de tecnologia
 
