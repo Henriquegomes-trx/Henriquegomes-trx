@@ -76,7 +76,12 @@ Estou em busca da minha primeira oportunidade na área de tecnologia, onde eu po
   tittle="PostgreSQL"
   width="40px"
   style="padding-rigth: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" />
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" /> 
+
+<br clear="left">
+
+---
+## Contato:
 
 
 ---
