@@ -82,8 +82,4 @@ Estou em busca da minha primeira oportunidade na área de tecnologia, onde eu po
 
 ---
 ## Contato:
-
-
----
-## Contato:
 [LinkedIn] https://www.linkedin.com/in/henrique-gomes | [WhatsApp](https://wa.me/5544998032123)
