@@ -77,3 +77,8 @@ Estou em busca da minha primeira oportunidade na área de tecnologia, onde eu po
   width="40px"
   style="padding-rigth: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" />
+
+
+---
+## Contato:
+[LinkedIn] https://www.linkedin.com/in/henrique-gomes | [WhatsApp](https://wa.me/5544998032123)
